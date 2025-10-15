@@ -1,5 +1,5 @@
 {
-  "name": "foodie-crush-demo",
+  "name": "vegan-proj",
   "version": "1.0.0",
   "description": "Demo static site + simple node auth server",
   "main": "server.js",

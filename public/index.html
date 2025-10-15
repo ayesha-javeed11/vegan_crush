@@ -80,14 +80,14 @@
                             <i class="fas fa-utensils text-white text-lg"></i>
                         </div>
                         <h1 class="text-2xl font-bold bg-gradient-to-r from-orange-500 to-red-500 bg-clip-text text-transparent">
-                            Foodie Crush
+                            Vegan Crush
                         </h1>
                     </div>
                     
                     <!-- Foodie Crush Corporate -->
                     <div class="hidden md:block">
                         <a href="corporate.html" class="text-gray-600 font-medium hover:text-orange-500 cursor-pointer transition-colors">
-                            Foodie Crush Corporate
+                            Vegan Crush Corporate
                         </a>
                     </div>
                 </div>
@@ -191,7 +191,7 @@
 <div class="gradient-bg text-white py-4">
     <div class="container mx-auto px-4">
         <h2 id="welcomeMessage" class="text-2xl font-bold text-center">
-            Welcome to Foodie Crush!
+            Welcome to Vegan Crush!
         </h2>
     </div>
 </div>
@@ -210,7 +210,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
     if (currentUser && currentUser.username) {
         // Show personalized welcome
-        welcomeEl.textContent = `Welcome to Foodie Crush, ${currentUser.username}!`;
+        welcomeEl.textContent = `Welcome to Vegan  Crush, ${currentUser.username}!`;
 
         // Ensure cart exists
         const cartKey = `cart_${currentUser.username}`;
@@ -248,35 +248,35 @@ window.addEventListener('DOMContentLoaded', () => {
                 </div>
             </div>
             <div class="min-w-full h-full relative">
-                <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=1200&h=400&fit=crop" alt="Pizza Mania" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" alt="Pizza Mania" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="min-w-full h-full bg-gradient-to-r from-green-500 to-blue-500 flex items-center justify-center text-white" style="display: none;">
                     <div class="text-center">
-                        <h3 class="text-4xl font-bold mb-4">🍕 Pizza Mania</h3>
-                        <p class="text-xl mb-6">Buy 1 Get 1 Free on All Pizzas</p>
+                        <h3 class="text-4xl font-bold mb-4">🥗 Vegan Salad</h3>
+                        <p class="text-xl mb-6">Buy 1 Get 1 Free on All Salads</p>
                         <button class="bg-white text-green-500 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors">Grab Deal</button>
                     </div>
                 </div>
                 <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center text-white">
                     <div class="text-center">
-                        <h3 class="text-4xl font-bold mb-4">🍕 Pizza Mania</h3>
-                        <p class="text-xl mb-6">Buy 1 Get 1 Free on All Pizzas</p>
+                        <h3 class="text-4xl font-bold mb-4">🥗 Vegan Salad</h3>
+                        <p class="text-xl mb-6">Buy 1 Get 1 Free on All Salads</p>
                         <button class="bg-white text-green-500 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors">Grab Deal</button>
                     </div>
                 </div>
             </div>
             <div class="min-w-full h-full relative">
-                <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=1200&h=400&fit=crop" alt="Sweet Treats" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <img src="https://images.pexels.com/photos/30660302/pexels-photo-30660302.jpeg?cs=srgb&dl=pexels-shootsaga-30660302.jpg&fm=jpg" alt="Sweet Treats" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="min-w-full h-full bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center text-white" style="display: none;">
                     <div class="text-center">
-                        <h3 class="text-4xl font-bold mb-4">🍦 Sweet Treats</h3>
-                        <p class="text-xl mb-6">Desserts & Ice Cream Starting at ₹99</p>
+                        <h3 class="text-4xl font-bold mb-4">🌮 Vegan Tacos</h3>
+                        <p class="text-xl mb-6">Vegan Tacos Starting at ₹99</p>
                         <button class="bg-white text-purple-500 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors">Explore</button>
                     </div>
                 </div>
                 <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center text-white">
                     <div class="text-center">
-                        <h3 class="text-4xl font-bold mb-4">🍦 Sweet Treats</h3>
-                        <p class="text-xl mb-6">Desserts & Ice Cream Starting at ₹99</p>
+                        <h3 class="text-4xl font-bold mb-4">🌮 Vegan Tacos</h3>
+                        <p class="text-xl mb-6"> Vegan Tacos Starting at ₹99</p>
                         <button class="bg-white text-purple-500 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors">Explore</button>
                     </div>
                 </div>
@@ -315,41 +315,14 @@ window.addEventListener('DOMContentLoaded', () => {
                     <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-2xl">🍦</div>
                     <span class="font-medium text-gray-700">Ice Cream</span>
                 </button>
-                <button onclick="filterByCategory('beverage')" class="category-btn flex flex-col items-center space-y-2 p-4 rounded-lg hover:bg-orange-50 transition-colors min-w-max">
-                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-2xl">🥤</div>
-                    <span class="font-medium text-gray-700">Beverages</span>
+                <button onclick="filterByCategory('Salads')" class="category-btn flex flex-col items-center space-y-2 p-4 rounded-lg hover:bg-orange-50 transition-colors min-w-max">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-2xl">🥗</div>
+                    <span class="font-medium text-gray-700">Salads</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Filters -->
-    <div class="bg-gray-100 py-4">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-wrap items-center justify-between gap-4">
-                <div class="flex items-center space-x-4">
-                    <select id="cuisineFilter" onchange="filterByCuisine()" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
-                        <option value="">Choose a Cuisine</option>
-                        <option value="indian">Indian</option>
-                        <option value="chinese">Chinese</option>
-                        <option value="italian">Italian</option>
-                    </select>
-                    
-                    <div class="flex items-center space-x-2">
-                        <button onclick="filterByType('veg')" id="vegBtn" class="px-4 py-2 border-2 border-green-500 text-green-600 rounded-lg hover:bg-green-50 transition-colors">
-                            <i class="fas fa-leaf mr-2"></i>Veg
-                        </button>
-                        <button onclick="filterByType('nonveg')" id="nonvegBtn" class="px-4 py-2 border-2 border-red-500 text-red-600 rounded-lg hover:bg-red-50 transition-colors">
-                            <i class="fas fa-drumstick-bite mr-2"></i>Non-Veg
-                        </button>
-                        <button onclick="clearFilters()" class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600 transition-colors">
-                            Clear All
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- Best Sellers Section -->
     <div class="container mx-auto px-4 py-12">
@@ -411,16 +384,16 @@ window.addEventListener('DOMContentLoaded', () => {
             <!-- Team Name -->
             <div>
                 <h4 class="text-lg font-bold mb-2 text-orange-400">Team Name</h4>
-                <p class="text-gray-300">XYZ</p>
+                <p class="text-gray-300">The Dynamites</p>
             </div>
 
             <!-- Team Members -->
             <div>
                 <h4 class="text-lg font-bold mb-2 text-orange-400">Team Members</h4>
                 <ul class="text-gray-300 list-disc list-inside space-y-1">
-                    <li>A</li>
-                    <li>B</li>
-                    <li>C</li>
+                    <li>Aamna</li>
+                    <li>Ayesha</li>
+                    <li>Samiya</li>
                 </ul>
             </div>
         </div>
@@ -432,7 +405,7 @@ window.addEventListener('DOMContentLoaded', () => {
                     <i class="fas fa-utensils text-white text-lg"></i>
                 </div>
                 <h3 class="text-xl font-bold bg-gradient-to-r from-orange-400 to-red-400 bg-clip-text text-transparent">
-                    Foodie Crush
+                    Vegan Crush
                 </h3>
             </div>
             <p class="text-gray-300 mb-4 md:mb-0">Delicious food delivered to your doorstep. Fresh, fast, and always satisfying.</p>
@@ -471,23 +444,23 @@ window.addEventListener('DOMContentLoaded', () => {
         const foodItems = [
             {
                 id: 1,
-                name: "Classic Foodie Burger",
+                name: "Classic Vegan Burger",
                 price: 299,
-                image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop",
+                image: "https://www.noracooks.com/wp-content/uploads/2023/04/veggie-burgers-1-2.jpg",
                 category: "burger",
                 cuisine: "indian",
-                type: "nonveg",
-                description: "Juicy chicken patty with fresh vegetables"
+                type: "veg",
+                description: "Delicious plant-based patty topped with vegan cheese and crisp greens"
             },
             {
                 id: 2,
-                name: "Spicy Crush Chicken Burger",
+                name: "Black Bean Vegan Burger",
                 price: 349,
-                image: "https://images.immediate.co.uk/production/volatile/sites/30/2025/04/Crispiest-buttermilk-fried-chicken-burgers-90854e5.jpg",
+                image: "https://blog.fatfreevegan.com/wp-content/uploads/2017/10/simple-black-bean-burger-fb2.jpg",
                 category: "burger",
                 cuisine: "indian",
-                type: "nonveg",
-                description: "Extra spicy chicken burger with special sauce"
+                type: "veg",
+                description: "Hearty black bean patty with fresh veggies and vegan sauce. 🌱🍔"
             },
             {
                 id: 3,
@@ -511,13 +484,13 @@ window.addEventListener('DOMContentLoaded', () => {
             },
             {
                 id: 5,
-                name: "Chicken Supreme Pizza",
+                name: "Vegan Pesto Pizza",
                 price: 549,
-                image: "https://images.unsplash.com/photo-1604917869287-3ae73c77e227?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y2hpY2tlbiUyMHBpenphfGVufDB8fDB8fHww",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHL1sLZNr9Z9kTaCYc91AyMJnQdlP8i9hS8Q&s",
                 category: "pizza",
                 cuisine: "italian",
-                type: "nonveg",
-                description: "Loaded with chicken and vegetables"
+                type: "veg",
+                description: "Loaded with fresh vegetables, vegan cheese, and fragrant pesto sauce"
             },
             {
                 id: 6,
@@ -531,13 +504,13 @@ window.addEventListener('DOMContentLoaded', () => {
             },
             {
                 id: 7,
-                name: "Chicken Biryani",
+                name: "Paneer Veg Biryani",
                 price: 449,
-                image: "https://vismaifood.com/storage/app/uploads/public/e12/7b7/127/thumb__1200_0_0_0_auto.jpg",
+                image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2023/02/paneer-biryani-recipe.jpg",
                 category: "biryani",
                 cuisine: "indian",
-                type: "nonveg",
-                description: "Aromatic basmati rice with tender chicken"
+                type: "veg",
+                description: "Aromatic basmati rice with fresh vegetables"
             },
             {
                 id: 8,
@@ -581,53 +554,53 @@ window.addEventListener('DOMContentLoaded', () => {
             },
             {
                 id: 12,
-                name: "Chicken Manchurian",
+                name: "veg Manchurian",
                 price: 329,
-                image: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&h=300&fit=crop",
+                image: "https://myfoodstory.com/wp-content/uploads/2021/10/Veg-Manchurian-FI-1.jpg",
                 category: "chinese",
                 cuisine: "chinese",
-                type: "nonveg",
-                description: "Crispy chicken in tangy sauce"
+                type: "veg",
+                description: "Crispy veg balls in tangy sauce"
             },
             {
                 id: 13,
-                name: "Pepperoni Pizza",
+                name: "Mushroom & Spinach Vegan Pizza",
                 price: 499,
-                image: "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL-xeIwMow-vTsk1N13DJ1NcD2XmL3zVW3tA&s",
                 category: "pizza",
                 cuisine: "italian",
-                type: "nonveg",
-                description: "Classic pepperoni pizza with extra cheese"
+                type: "veg",
+                description: "Classic pizza with extra cheese"
             },
             {
                 id: 14,
-                name: "Fish & Chips",
+                name: "Quinoa & Roasted Veggie Bowl",
                 price: 399,
-                image: "https://images.unsplash.com/photo-1544982503-9f984c14501a?w=400&h=300&fit=crop",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBpw7UEJxkF7aSoxPU7HWidv2qicBqvfyFqA&s",
                 category: "seafood",
                 cuisine: "italian",
-                type: "nonveg",
-                description: "Crispy battered fish with golden fries"
+                type: "veg",
+                description: "A wholesome bowl of quinoa, roasted seasonal vegetables, chickpeas, and a tangy lemon-tahini dressing"
             },
             {
                 id: 15,
-                name: "Chicken Tikka",
+                name: "Veg Spring Rolls",
                 price: 379,
-                image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop",
-                category: "indian",
-                cuisine: "indian",
-                type: "nonveg",
-                description: "Grilled chicken marinated in spices"
-            },
-            {
-                id: 16,
-                name: "Paneer Butter Masala",
-                price: 299,
-                image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop",
+                image: "https://www.cubesnjuliennes.com/wp-content/uploads/2021/01/Spring-Roll-Recipe.jpg",
                 category: "indian",
                 cuisine: "indian",
                 type: "veg",
-                description: "Creamy paneer curry with butter and spices"
+                description: "Crispy golden rolls stuffed with fresh, spiced vegetables and served with a tangy dip."
+            },
+            {
+                id: 16,
+                name: "Veggie Crunch Taco",
+                price: 299,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJspHFMAvt0XGCC4BqmJSKpSjNZvlitYkDQ&s",
+                category: "indian",
+                cuisine: "indian",
+                type: "veg",
+                description: "A burst of fresh veggies with zesty salsa in every bite."
             },
             {
                 id: 17,
@@ -651,23 +624,23 @@ window.addEventListener('DOMContentLoaded', () => {
             },
             {
                 id: 19,
-                name: "Chicken Fried Rice",
+                name: "Rainbow Veg Bowl",
                 price: 279,
-                image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop",
-                category: "chinese",
+                image: "https://www.realsimple.com/thmb/vW8Eur_1L5UyxF3sceQ0QvpSfA4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/RS0625DINN_peanutty-tofu-bowls_2899-256f7b4a423541fe9c7b4d83f8b80ae3.jpg",
+                category: "Salads",
                 cuisine: "chinese",
-                type: "nonveg",
-                description: "Wok-fried rice with chicken and vegetables"
+                type: "veg",
+                description: "A vibrant mix of fresh, crisp vegetables drizzled with a tangy, refreshing dressing."
             },
             {
                 id: 20,
-                name: "Veg Spring Rolls",
+                name: "Chickpea & Avocado Salad",
                 price: 199,
-                image: "https://images.unsplash.com/photo-1544982503-9f984c14501a?w=400&h=300&fit=crop",
-                category: "chinese",
+                image: "https://freshapron.com/wp-content/uploads/2024/04/Chickpea-Avocado-Salad-14.jpg",
+                category: "Salads",
                 cuisine: "chinese",
                 type: "veg",
-                description: "Crispy vegetable spring rolls with sweet sauce"
+                description: "Creamy avocado and protein-packed chickpeas tossed with fresh herbs and a zesty dressing."
             }
         ];
 
